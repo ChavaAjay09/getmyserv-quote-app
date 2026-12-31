@@ -1,5 +1,14 @@
 # GetMyServ — Request a Quote App
 
+## Live Demo
+
+- **Frontend (Vercel):** https://getmyserv-quote-app.vercel.app
+- **Backend API (Render):** https://getmyserv-api.onrender.com/api/requests
+- **GitHub Repository:** https://github.com/ChavaAjay09/getmyserv-quote-app
+
+> Note: The backend runs on Render's free tier, so the first request after idle time may take ~20–40 seconds to wake up.
+
+
 A full-stack **Request a Quote** web application built with **Next.js (TypeScript)**, **Node.js / Express**, **Prisma ORM**, and **PostgreSQL**.
 
 The application allows users to browse service quote requests, view budgets, filter requests by category, and submit new quote requests with validated inputs.
